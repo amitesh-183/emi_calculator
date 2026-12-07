@@ -4,9 +4,10 @@ A small, step-by-step loan EMI calculator built with **React + TypeScript + Vite
 
 Instead of showing every field at once, the app asks one question at a time, validates it, and finally shows a review screen with a full EMI summary.
 
-## Live demo
+## GitHub repository
 
-[Open the calculator on CodeSandbox](https://codesandbox.io/s/ymnyqs)
+<!-- TODO: replace this placeholder with your repository URL -->
+[github.com/your-username/samadhaan](https://github.com/your-username/samadhaan)
 
 ## Features
 
